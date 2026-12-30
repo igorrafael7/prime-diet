@@ -18,8 +18,8 @@ O aplicativo usa Dart e Flutter na interface, SQLite para armazenar as refeiçõ
 Com o Flutter instalado e um emulador Android aberto ou um dispositivo conectado, execute no terminal:
 
 ```bash
-git clone https://github.com/igorrafael7/meu_app.git
-cd meu_app
+git clone https://github.com/igorrafael7/prime-diet.git
+cd prime-diet
 flutter pub get
 flutter run
 ```
