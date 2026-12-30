@@ -253,14 +253,6 @@ class _AuthScreenState extends State<AuthScreen> {
                         color: Colors.redAccent,
                       ),
                     ),
-                    const SizedBox(height: 10),
-                    const Text(
-                      "Login:\nztiago\nSenha:\n123456",
-                      textAlign: TextAlign.center,
-                      style: TextStyle(
-                        color: Colors.white54,
-                      ),
-                    ),
                   ],
                 ),
               ),
