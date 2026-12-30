@@ -1,17 +1,27 @@
-# meu_app
+# Prime Diet
 
-A new Flutter project.
+Aplicativo em Flutter para registrar refeições, acompanhar o total de calorias do dia e controlar o consumo de água.
 
-## Getting Started
+## Funcionalidades
 
-This project is a starting point for a Flutter application.
+- Registro de refeições com nome, calorias e foto opcional da galeria.
+- Resumo das refeições do dia com o total de calorias.
+- Registro de água em incrementos de 250 ml.
+- Login com sessão persistente e chat com IA.
 
-A few resources to get you started if this is your first Flutter project:
+## Tecnologias
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+O aplicativo usa Dart e Flutter na interface, SQLite para armazenar as refeições e SharedPreferences para manter a sessão e o registro de água.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Como executar
+
+Com o Flutter instalado e um emulador Android aberto ou um dispositivo conectado, execute no terminal:
+
+```bash
+git clone https://github.com/igorrafael7/meu_app.git
+cd meu_app
+flutter pub get
+flutter run
+```
+
+O login e o chat exigem conexão com a internet e dependem da disponibilidade das APIs externas configuradas em `lib/main.dart`.
